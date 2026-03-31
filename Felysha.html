@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kalkulator Sederhana</title>
+</head>
+<body>
+
+<h2>Perhitungan Dua Angka</h2>
+
+<input type="number" id="angka1" placeholder="Angka pertama">
+<br><br>
+<input type="number" id="angka2" placeholder="Angka kedua">
+<br><br>
+
+<button onclick="tambah()">Tambah</button>
+<button onclick="kurang()">Kurang</button>
+<button onclick="kali()">Kali</button>
+<button onclick="bagi()">Bagi</button>
+
+<p>Hasil: <span id="hasil"></span></p>
+
+<script>
+  function tambah() {
+    let a = document.getElementById("angka1").value;
+    let b = document.getElementById("angka2").value;
+    let hasil = Number(a) + Number(b);
+    document.getElementById("hasil").innerText = hasil;
+  }
+
+  function kurang() {
+    let a = document.getElementById("angka1").value;
+    let b = document.getElementById("angka2").value;
+    let hasil = Number(a) - Number(b);
+    document.getElementById("hasil").innerText = hasil;
+  }
+
+  function kali() {
+    let a = document.getElementById("angka1").value;
+    let b = document.getElementById("angka2").value;
+    let hasil = Number(a) * Number(b);
+    document.getElementById("hasil").innerText = hasil;
+  }
+
+  function bagi() {
+    let a = document.getElementById("angka1").value;
+    let b = document.getElementById("angka2").value;
+    let hasil = Number(a) / Number(b);
+    document.getElementById("hasil").innerText = hasil;
+  }
+</script>
+
+</body>
+</html>
